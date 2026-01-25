@@ -2,3 +2,5 @@ numpy
 scipy
 streamlit
 matplotlib
+fpdf
+yfinance
