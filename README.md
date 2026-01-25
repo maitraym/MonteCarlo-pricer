@@ -1,0 +1,1 @@
+A quantitative finance tool designed to estimate the fair value of European, Asian and American Call and Put options. This project simulates thousands of potential price paths using Geometric Brownian Motion (GBM) and calculates the expected payoff discounted to present value.
